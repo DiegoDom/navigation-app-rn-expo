@@ -15,6 +15,17 @@ const DrawerLayout = () => {
         },
       }}>
       <Drawer.Screen
+        name="(tabs)"
+        options={{
+          drawerLabel: 'Tabs + Stack',
+          title: 'Tabs + Stack',
+          headerShown: false,
+          drawerIcon: ({ color, size }) => (
+            <Ionicons size={size} name="albums-outline" color={color} />
+          ),
+        }}
+      />
+      <Drawer.Screen
         name="user/index"
         options={{
           drawerLabel: 'Users',
