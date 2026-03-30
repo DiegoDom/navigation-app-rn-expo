@@ -7,17 +7,17 @@ const HomeScreen = () => {
   return (
     <SafeAreaView>
       <View className="flex flex-col gap-3 px-10">
-        <Link href="/products" asChild>
+        <Link href="/tabs/(stack)/products" asChild>
           <CustomButton>Products</CustomButton>
         </Link>
-        <Link href="/profile" asChild>
+        <Link href="/tabs/(stack)/profile" asChild>
           <CustomButton variant="secondary">Profile</CustomButton>
         </Link>
-        <Link href="/settings" asChild>
+        <Link href="/tabs/(stack)/settings" asChild>
           <CustomButton variant="tertiary">Settings</CustomButton>
         </Link>
 
-        <Link href="/products" asChild>
+        <Link href="/tabs/(stack)/products" asChild>
           <CustomButton variant="tertiary" outline>
             Products
           </CustomButton>

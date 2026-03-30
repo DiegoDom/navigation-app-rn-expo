@@ -3,7 +3,11 @@ import { Stack } from 'expo-router';
 export default function StackLayout() {
   return (
     <Stack
-      screenOptions={{ headerShadowVisible: false, contentStyle: { backgroundColor: 'white' } }}>
+      screenOptions={{
+        headerShadowVisible: false,
+        contentStyle: { backgroundColor: 'white' },
+        headerShown: false,
+      }}>
       <Stack.Screen
         name="home/index"
         options={{

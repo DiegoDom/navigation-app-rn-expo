@@ -16,7 +16,7 @@ const ProductScreen = () => {
   }, [product, navigation]);
 
   if (!product) {
-    return <Redirect href="/products" />;
+    return <Redirect href="/tabs/(stack)/products" />;
   }
 
   return (
